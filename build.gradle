@@ -1,0 +1,75 @@
+// Gradle Configuration File
+// For more details take a look at the Java Quickstart chapter in the Gradle
+// user guide available at http://gradle.org/docs/4.8.1/userguide/tutorial_java_projects.html
+
+import org.gradle.api.tasks.testing.logging.TestLogEvent
+
+
+buildscript {
+    dependencies {
+        classpath 'org.asciidoctor:asciidoctorj-pdf:1.5.0-alpha.15'
+    }
+}
+
+plugins {
+    id 'java'
+    id 'org.asciidoctor.convert' version '1.5.6'
+}
+
+if (JavaVersion.current() == JavaVersion.VERSION_1_10
+        && System.getProperty('os.name').startsWith('Windows')) {
+    logger.warn('''\
+        ==============================================================================
+        *********************************** WARNING **********************************
+        ==============================================================================
+        You seem to be running Gradle with JDK 10 on Windows.
+        JDK 10 on Windows will fail to run tests in headless mode due to a JavaFX bug.
+        You are highly recommended to use JDK 9!
+        ==============================================================================
+        '''.stripIndent())
+}
+
+task wrapper(type: Wrapper) {
+    gradleVersion = '4.8.1'
+}
+
+asciidoctorj {
+    version = '1.5.5'
+}
+
+task Clean(type: Delete) {
+    delete '/src/asciidoc'
+}
+
+task CopyAsciiDocs(type: Copy) {
+        from (new File('.').absolutePath) {
+            include '*.asciidoc'
+        }
+        into '/src/asciidoc'
+}
+
+asciidoctor {
+    backends 'pdf'
+    sourceDir "/src/asciidoc"
+    outputDir "/docs"
+
+    attributes = [
+        'source-highlighter': 'coderay',
+        icons: 'font',
+        experimental: true,
+        idprefix: '',  // for compatibility with GitHub preview
+        idseparator: '-',
+        //'site-root': "${sourceDir}",  // must be the same as sourceDir, do not modify
+        //'site-name': 'AddressBook-Level4',
+        //'site-githuburl': 'https://github.com/se-edu/addressbook-level4',
+        //'site-seedu': true,  // delete this line if your project is not a fork (not a SE-EDU project)
+    ]
+
+    //options['template_dirs'].each {
+    //   inputs.files fileTree(it)
+    //}
+}
+
+
+
+defaultTasks 'Clean','CopyAsciiDocs','asciidoctor'

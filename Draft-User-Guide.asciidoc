@@ -199,7 +199,8 @@ There is no need to save manually.
 // tag::dataencryption[]
 === Encrypting data files `[coming in v2.0]`
 
-_{explain how the user can enable/disable data encryption}_
+Allow user to enable encryption by calling `encrypt p/PASSWORD` +
+Application will prompt for decryption password if encryption is enabled
 // end::dataencryption[]
 
 == FAQ

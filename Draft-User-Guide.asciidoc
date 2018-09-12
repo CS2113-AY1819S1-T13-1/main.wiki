@@ -1,5 +1,5 @@
 = Student Planner - User Guide
-Adrian <https://github.com/QzSG>
+Adrian <https://github.com/QzSG>; Lu Han <https://github.com/luhan02>;
 :site-section: DraftUserGuide
 :toc:
 :toc-title:

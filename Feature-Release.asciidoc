@@ -1,7 +1,7 @@
 == Feature Release
 // Authors : Adrian <https://github.com/QzSG>; Lu Han <https://github.com/luhan02>
 
-[cols="<25%,25%,25%,25%,25%",options="header",width="50%"]
+[cols="<15%,17%,17%,17%,17%,17%",options="header",width="50%"]
 |==================================
 |Name \ Milestone      |v1.1|v1.2|v1.3| v1.4 | v2.0
 

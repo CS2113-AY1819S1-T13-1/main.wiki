@@ -1,5 +1,5 @@
 = Feature Release
-Adrian <https://github.com/QzSG>; Lu Han <https://github.com/luhan02>; Ian <https://github.com/ian-tjahjono>;
+Adrian <https://github.com/QzSG>; Lu Han <https://github.com/luhan02>; Ian <https://github.com/ian-tjahjono>
 :site-section: DraftDeveloperGuide
 :toc:
 :toc-title:

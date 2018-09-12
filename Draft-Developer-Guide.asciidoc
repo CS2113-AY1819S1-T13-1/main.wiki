@@ -46,9 +46,9 @@ Priorities: High (must have) - `* * \*`, Medium (nice to have) - `* \*`, Low (un
 
 |`* * *` |user |delete a task |remove entries that I no longer need
 
-|`* * *` |user |find a task by name |locate details of tasks without having to go through the entire list
+|`* * *` |user |find a task by name |locate task/s without having to go through the entire list
 
-|`* * *` |user |find a task by details |locate details of tasks without having to go through the entire list
+|`* * *` |user |find a task by details |locate task/s without having to go through the details of the entire list of tasks
 
 |`* * *` |user with many tasks in the address book |sort tasks by deadline |locate upcoming due tasks easily
 
@@ -65,14 +65,12 @@ _{More to be added}_
 (For all use cases below, the *System* is the `StudentPlanner` and the *Actor* is the `user`, unless specified otherwise)
 
 [discrete]
-=== Use case: Add task
+=== Use case: List task (UC1)
 
 *MSS*
 
 1.  User requests to list tasks
 2.  StudentPlanner shows a list of tasks
-3.  User requests to add a new task in the list
-4.  StudentPlanner updates the list of tasks
 +
 Use case ends.
 
@@ -82,18 +80,39 @@ Use case ends.
 * 2a. The list is empty.
 +
 [none]
-** 2a1. StudentPlanner adds the tasks to the list 
+** 2a1. StudentPlanner informs User that there are no tasks.
 Use case ends.
 
-* 3a. The given index is invalid.
-+
-[none]
-** 3a1. StudentPlanner shows an error message.
-+
-Use case resumes at step 2.
 
 [discrete]
-=== Use case: Delete task
+=== Use case: Add task (UC2)
+
+*MSS*
+
+1.  User requests to add a new task with details
+2.  StudentPlanner adds new task with given details
++
+Use case ends.
+
+*Extensions*
+
+
+* 2a. A similar tasks exists.
++
+[none]
+** 2a1. StudentPlanner informs user about skipping adding possible duplicated task.
++
+Use case ends.
+* 2b. Insufficient or Invalid details provided.
++
+[none]
+** 2b1. StudentPlanner informs user about unsuccessful adding of task.
+** 2b1. StudentPlanner <<_use_case_app_usage_uc6,shows application usage (UC6)>>
++
+Use case ends.
+
+[discrete]
+=== Use case: Delete task (UC3)
 
 *MSS*
 
@@ -119,14 +138,68 @@ Use case ends.
 Use case resumes at step 2.
 
 [discrete]
-=== Use case: Find tasks by name
+=== Use case: Find tasks by name (UC4)
+*Prerequisite*
+
+1. At least one tasks exists
 
 *MSS*
 
-1.  User requests to list tasks
-2.  StudentPlanner shows a list of tasks
-3.  User requests to find a task by name in the list
-4.  StudentPlanner shows the list of tasks with the keyword
+1.  User requests to find task by name/s in the list
+2.  StudentPlanner shows the list of task/s with provided name/s
++
+Use case ends.
+
+*Extensions*
+
+[none]
+* 2a. The list is empty.
+[none]
+** 2a1. StudentPlanner informs user that no tasks found 
++
+Use case ends.
+
+[discrete]
+=== Use case: Find tasks by details (UC5)
+*Prerequisite*
+
+1. At least one tasks exists
+
+*MSS*
+
+1.  User requests to find tasks by details
+2.  StudentPlanner shows the list of task/s with provided details/s
++
+Use case ends.
+
+*Extensions*
+
+[none]
+* 2a. The list is empty.
+[none]
+** 2a1. StudentPlanner informs user that no tasks found 
++
+Use case ends.
+
+
+[discrete]
+=== Use case: App Usage (UC6)
+
+*MSS*
+
+1.  User requests to see help
+2.  StudentPlanner shows help and example usage.
++
+Use case ends.
+
+[discrete]
+=== Use case: Invalid command (UC7)
+
+*MSS*
+
+1.  User enters a command that does not exists
+2.  StudentPlanner informs User about unknown command
+3.  StudentPlanner <<_use_case_app_usage_uc6,shows application usage (UC6)>>
 +
 Use case ends.
 
@@ -156,16 +229,19 @@ A contact detail that is not meant to be shared with others
 [appendix]
 == Product Survey
 
-*Product Name*
+*EverNote*
 
-Author: ...
+Author: Adrian Tan link:https://github.com/QzSG[@QzSG]
 
 Pros:
 
-* ...
-* ...
+* Lots of features including
+
+** Tasks, Events, Notes, Meetings
+* Cross Platform
 
 Cons:
 
-* ...
-* ...
+* No power user friendly features like in built console based commands
+* Not free, good features are premium only
+* Not open source.

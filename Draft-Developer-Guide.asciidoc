@@ -60,6 +60,8 @@ Priorities: High (must have) - `* * \*`, Medium (nice to have) - `* \*`, Low (un
 
 |`* *` |paranoid user|backup tasks online |I have a backup in case my desktop computer dies or I have to switch computers.
 
+|`* *` |user|be notified of upcoming deadlines |complete the tasks on time
+
 |=======================================================================
 
 _{More to be added}_

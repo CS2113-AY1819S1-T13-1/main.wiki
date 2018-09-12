@@ -23,7 +23,7 @@ link:https://github.com/orgs/CS2113-AY1819S1-T13-1/people/ian-tjahjono[@ian-tjah
 |Lu Han
 
 link:https://github.com/luhan02[@luhan02]
-|Help |History |Notification | |
+|Help |History |Clear |Notification |
 
 |Mario
 

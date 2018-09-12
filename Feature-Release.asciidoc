@@ -8,12 +8,12 @@
 |Adrian Tan
 
 link:https://github.com/QzSG[@QzSG]
-|Find |Edit | | |
+|Find |Sortable | | |
 
 |Chen Song Jian
 
 link:https://github.com/ChenSongJian[@ChenSongJian]
-|List | | | |
+|List |Edit | | |
 
 |Ian Tjahjono
 

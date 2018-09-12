@@ -8,7 +8,7 @@
 |Adrian Tan
 
 link:https://github.com/QzSG[@QzSG]
-|Find |Sort | | |
+|Add || | |
 
 |Chen Song Jian
 
@@ -28,7 +28,7 @@ link:https://github.com/luhan02[@luhan02]
 |Mario
 
 link:https://github.com/orgs/CS2113-AY1819S1-T13-1/people/T0roloco[@T0roloco]
-|Add | | | |
+|Sort |Find | | |
 
 
 |==================================

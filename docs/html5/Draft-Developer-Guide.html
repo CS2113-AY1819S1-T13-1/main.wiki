@@ -1,0 +1,678 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><!--[if IE]><meta http-equiv="X-UA-Compatible" content="IE=edge"><![endif]--><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="generator" content="Asciidoctor 1.5.6.1"><meta name="author" content="Adrian"><title>Student Planner Level 4 - Developer Guide</title><link rel="stylesheet" href="stylesheets/gh-pages.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.5.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="stylesheets/coderay-asciidoctor.css"></head><body class="article"><div id="site-header"><nav class="navbar navbar-light bg-light"><div class="container"><ul class="navbar-nav"><li class="nav-item"><a class="nav-link" href="User-Guide.html">User Guide</a></li><li class="nav-item"><a class="nav-link" href="Developer-Guide.html">Developer Guide</a></li><li class="nav-item"><a class="nav-link" href="About-Us.html">About Us</a></li><li class="nav-item"><a class="nav-link" href="Contact-Us.html">Contact Us</a></li></ul></div></nav></div><div id="header"><h1>Student Planner Level 4 - Developer Guide</h1><div class="details"><span class="author" id="author">Adrian</span><br><span class="email" id="email"><a href="https://github.com/QzSG" class="bare">https://github.com/QzSG</a></span><br></div></div><div id="content"><div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>By: <code>CS2113-AY1819S1-T13-1</code>      Since: <code>September</code>      Licence: <code>MIT</code></p>
+</div>
+<div class="paragraph">
+<p><a href="https://github.com/CS2113-AY1819S1-T13-1/main/wiki">GitHub Wiki Link</a> (For easy reading and better formatting) :</p>
+</div>
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+ONLY CONTAINS PORTIONS FROM APPENDIX B TO H (A to G in this document) from full developer guide
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div id="toc" class="toc">
+<div id="toctitle"></div>
+<ul class="sectlevel1">
+<li><a href="#product-scope">Appendix A: Product Scope</a></li>
+<li><a href="#user-stories">Appendix B: User Stories</a></li>
+<li><a href="#use-cases">Appendix C: Use Cases</a></li>
+<li><a href="#non-functional-requirements">Appendix D: Non Functional Requirements</a></li>
+<li><a href="#glossary">Appendix E: Glossary</a></li>
+<li><a href="#product-survey">Appendix F: Product Survey</a></li>
+</ul>
+</div>
+</div>
+<div class="sect1">
+<h2 id="product-scope"><a class="link" href="#product-scope">Appendix A: Product Scope</a></h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><strong>Target user profile</strong>: Busy final year SoC/Business Double Major student.</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>has a need to manage a significant number of tasks</p>
+</li>
+<li>
+<p>prefer desktop apps over other types</p>
+</li>
+<li>
+<p>can type fast</p>
+</li>
+<li>
+<p>prefers typing over mouse input</p>
+</li>
+<li>
+<p>is reasonably comfortable using CLI apps</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p><strong>Value proposition</strong>: manage tasks faster than a typical mouse/GUI driven app</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="user-stories"><a class="link" href="#user-stories">Appendix B: User Stories</a></h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Priorities: High (must have) - <code>* * *</code>, Medium (nice to have) - <code>* *</code>, Low (unlikely to have) - <code>*</code></p>
+</div>
+<table class="tableblock frame-all grid-all" style="width: 59%;">
+<colgroup>
+<col style="width: 22%;">
+<col style="width: 23%;">
+<col style="width: 25%;">
+<col style="width: 30%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Priority</th>
+<th class="tableblock halign-left valign-top">As a &#8230;&#8203;</th>
+<th class="tableblock halign-left valign-top">I want to &#8230;&#8203;</th>
+<th class="tableblock halign-left valign-top">So that I can&#8230;&#8203;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>* * *</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">new user</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">see usage instructions</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">refer to instructions when I forget how to use the App</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>* * *</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">user</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">add a new task</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">track the tasks</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>* * *</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">user</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">delete a task</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">remove entries that I no longer need</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>* * *</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">user</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">find a task by name</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">locate task/s without having to go through the entire list</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>* * *</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">user</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">find a task by details</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">locate task/s without having to go through the details of the entire list of tasks</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>* * *</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">user with many tasks in the address book</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">sort tasks by deadline</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">locate upcoming due tasks easily</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>* * *</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">user with many tasks in the address book</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">sort tasks by priority</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">locate important tasks easily</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>* *</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">paranoid user</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">backup tasks locally</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">I have a backup in case I accidentally delete my tasks file</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>* *</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">paranoid user</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">backup tasks online</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">I have a backup in case my desktop computer dies or I have to switch computers.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>* *</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">user</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">be notified of upcoming deadlines</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">complete the tasks on time</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p><em>{More to be added}</em></p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="use-cases"><a class="link" href="#use-cases">Appendix C: Use Cases</a></h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>(For all use cases below, the <strong>System</strong> is the <code>StudentPlanner</code> and the <strong>Actor</strong> is the <code>user</code>, unless specified otherwise)</p>
+</div>
+<h3 id="use-case-list-task-uc1" class="discrete">Use case: List task (UC1)</h3>
+<div class="paragraph">
+<p><strong>MSS</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>User requests to list tasks</p>
+</li>
+<li>
+<p>StudentPlanner shows a list of tasks</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>Extensions</strong></p>
+</div>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a. The list is empty.</p>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a1. StudentPlanner informs User that there are no tasks.
+Use case ends.</p>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<h3 id="use-case-add-task-uc2" class="discrete">Use case: Add task (UC2)</h3>
+<div class="paragraph">
+<p><strong>MSS</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>User requests to add a new task with details</p>
+</li>
+<li>
+<p>StudentPlanner adds new task with given details</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>Extensions</strong></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>2a. A similar tasks exists.</p>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a1. StudentPlanner informs user about skipping adding possible duplicated task.</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>2b. Insufficient or Invalid details provided.</p>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2b1. StudentPlanner informs user about unsuccessful adding of task.</p>
+</li>
+<li>
+<p>2b1. StudentPlanner <a href="#_use_case_app_usage_uc6">shows application usage (UC6)</a></p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<h3 id="use-case-delete-task-uc3" class="discrete">Use case: Delete task (UC3)</h3>
+<div class="paragraph">
+<p><strong>MSS</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>User requests to list tasks</p>
+</li>
+<li>
+<p>StudentPlanner shows a list of tasks</p>
+</li>
+<li>
+<p>User requests to delete a specific task in the list</p>
+</li>
+<li>
+<p>StudentPlanner deletes the task</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>Extensions</strong></p>
+</div>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a. The list is empty.</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+<li>
+<p>3a. The given index is invalid.</p>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>3a1. StudentPlanner shows an error message.</p>
+<div class="paragraph">
+<p>Use case resumes at step 2.</p>
+</div>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<h3 id="use-case-find-tasks-by-name-uc4" class="discrete">Use case: Find tasks by name (UC4)</h3>
+<div class="paragraph">
+<p><strong>Prerequisite</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>At least one tasks exists</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>MSS</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>User requests to find task by name/s in the list</p>
+</li>
+<li>
+<p>StudentPlanner shows the list of task/s with provided name/s</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>Extensions</strong></p>
+</div>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a. The list is empty.</p>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a1. StudentPlanner informs user that no tasks found</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<h3 id="use-case-find-tasks-by-details-uc5" class="discrete">Use case: Find tasks by details (UC5)</h3>
+<div class="paragraph">
+<p><strong>Prerequisite</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>At least one tasks exists</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>MSS</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>User requests to find tasks by details</p>
+</li>
+<li>
+<p>StudentPlanner shows the list of task/s with provided details/s</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>Extensions</strong></p>
+</div>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a. The list is empty.</p>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a1. StudentPlanner informs user that no tasks found</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<h3 id="use-case-app-usage-uc6" class="discrete">Use case: App Usage (UC6)</h3>
+<div class="paragraph">
+<p><strong>MSS</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>User requests to see help</p>
+</li>
+<li>
+<p>StudentPlanner shows help and example usage.</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ol>
+</div>
+<h3 id="use-case-invalid-command-uc7" class="discrete">Use case: Invalid command (UC7)</h3>
+<div class="paragraph">
+<p><strong>MSS</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>User enters a command that does not exists</p>
+</li>
+<li>
+<p>StudentPlanner informs User about unknown command</p>
+</li>
+<li>
+<p>StudentPlanner <a href="#_use_case_app_usage_uc6">shows application usage (UC6)</a></p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ol>
+</div>
+<h3 id="use-case-local-tasks-backup-uc8" class="discrete">Use case: Local tasks backup (UC8)</h3>
+<div class="paragraph">
+<p><strong>Prerequisite</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>At least one tasks exists</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>MSS</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>User requests to backup all data to another local folder</p>
+</li>
+<li>
+<p>StudentPlanner backups current data to specified folder</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>Extensions</strong></p>
+</div>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a. Folder provided cannot be written to</p>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a1. StudentPlanner informs user that folder cannot be used for backup</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<h3 id="use-case-local-tasks-backup-uc8-2" class="discrete">Use case: Local tasks backup (UC8)</h3>
+<div class="paragraph">
+<p><strong>Prerequisite</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>At least one tasks exists</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>MSS</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>User requests to backup all data to another local folder</p>
+</li>
+<li>
+<p>StudentPlanner backups current data to specified folder</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>Extensions</strong></p>
+</div>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a. Folder provided cannot be written to</p>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a1. StudentPlanner informs user that folder cannot be used for backup</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<h3 id="use-case-online-tasks-backup-uc9" class="discrete">Use case: Online tasks backup (UC9)</h3>
+<div class="paragraph">
+<p><strong>Prerequisite</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>At least one online backup service has been set up.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>MSS</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>User requests to backup all data to an online service</p>
+</li>
+<li>
+<p>StudentPlanner backups current data to online service</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><strong>Extensions</strong></p>
+</div>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a. Service has not been set up previously</p>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2a1. StudentPlanner prompts user to first set up the specified online service.</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>2b. Service is not recognised or unsupported</p>
+<div class="ulist none">
+<ul class="none">
+<li>
+<p>2b1. StudentPlanner shows error.</p>
+</li>
+<li>
+<p>2b2. StudentPlanner shows help for online backup.</p>
+<div class="paragraph">
+<p>Use case ends.</p>
+</div>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p><em>{More to be added}</em></p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="non-functional-requirements"><a class="link" href="#non-functional-requirements">Appendix D: Non Functional Requirements</a></h2>
+<div class="sectionbody">
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Should work on any <a href="#mainstream-os">mainstream OS</a> as long as it has Java <code>9</code> or higher installed.</p>
+</li>
+<li>
+<p>Should be able to hold up to 1000 tasks without a noticeable sluggishness in performance for typical usage.</p>
+</li>
+<li>
+<p>A user with above average typing speed for regular English text (i.e. not code, not system admin commands) should be able to accomplish most of the tasks faster using commands than using the mouse.</p>
+</li>
+<li>
+<p>Should take no longer than 5 seconds on each startup</p>
+</li>
+<li>
+<p>Should have internet connectivity for features requiring online interactivity.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><em>{More to be added}</em></p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="glossary"><a class="link" href="#glossary">Appendix E: Glossary</a></h2>
+<div class="sectionbody">
+<div class="dlist">
+<dl>
+<dt class="hdlist1"><a id="mainstream-os"></a> Mainstream OS</dt>
+<dd>
+<p>Windows, Linux, Unix, OS-X</p>
+</dd>
+<dt class="hdlist1"><a id="private-contact-detail"></a> Private contact detail</dt>
+<dd>
+<p>A contact detail that is not meant to be shared with others</p>
+</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="product-survey"><a class="link" href="#product-survey">Appendix F: Product Survey</a></h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><strong>EverNote</strong></p>
+</div>
+<div class="paragraph">
+<p>Author: Adrian Tan <a href="https://github.com/QzSG">@QzSG</a></p>
+</div>
+<div class="paragraph">
+<p>Pros:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Lots of features including</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Tasks, Events, Notes, Meetings</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Cross Platform</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Cons:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>No power user friendly features like in built console based commands</p>
+</li>
+<li>
+<p>Not free, good features are premium only</p>
+</li>
+<li>
+<p>Not open source.</p>
+</li>
+</ul>
+</div>
+</div>
+</div></div><div id="footer"><div class="container"><div id="footer-text">Last updated 2018-09-12 19:27:41 SGT</div></div></div></body></html>

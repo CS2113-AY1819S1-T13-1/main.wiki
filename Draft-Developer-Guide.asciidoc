@@ -42,7 +42,7 @@ Priorities: High (must have) - `* * \*`, Medium (nice to have) - `* \*`, Low (un
 |Priority |As a ... |I want to ... |So that I can...
 |`* * *` |new user |see usage instructions |refer to instructions when I forget how to use the App
 
-|`* * *` |user |add a new task |
+|`* * *` |user |add a new task | track the tasks
 
 |`* * *` |user |delete a task |remove entries that I no longer need
 
@@ -65,14 +65,42 @@ _{More to be added}_
 (For all use cases below, the *System* is the `StudentPlanner` and the *Actor* is the `user`, unless specified otherwise)
 
 [discrete]
+=== Use case: Add task
+
+*MSS*
+
+1.  User requests to list tasks
+2.  StudentPlanner shows a list of tasks
+3.  User requests to add a new task in the list
+4.  StudentPlanner updates the list of tasks
++
+Use case ends.
+
+*Extensions*
+
+[none]
+* 2a. The list is empty.
++
+[none]
+** 2a1. StudentPlanner adds the tasks to the list 
+Use case ends.
+
+* 3a. The given index is invalid.
++
+[none]
+** 3a1. StudentPlanner shows an error message.
++
+Use case resumes at step 2.
+
+[discrete]
 === Use case: Delete task
 
 *MSS*
 
 1.  User requests to list tasks
-2.  AddressBook shows a list of tasks
+2.  StudentPlanner shows a list of tasks
 3.  User requests to delete a specific task in the list
-4.  AddressBook deletes the task
+4.  StudentPlanner deletes the task
 +
 Use case ends.
 
@@ -86,9 +114,22 @@ Use case ends.
 * 3a. The given index is invalid.
 +
 [none]
-** 3a1. AddressBook shows an error message.
+** 3a1. StudentPlanner shows an error message.
 +
 Use case resumes at step 2.
+
+[discrete]
+=== Use case: Find tasks by name
+
+*MSS*
+
+1.  User requests to list tasks
+2.  StudentPlanner shows a list of tasks
+3.  User requests to find a task by name in the list
+4.  StudentPlanner shows the list of tasks with the keyword
++
+Use case ends.
+
 
 _{More to be added}_
 

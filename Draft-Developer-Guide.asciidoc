@@ -17,6 +17,8 @@ endif::[]
 
 By: `CS2113-AY1819S1-T13-1`      Since: `September`      Licence: `MIT`
 
+link:https://github.com/CS2113-AY1819S1-T13-1/main/wiki[GitHub Wiki Link] (For easy reading and better formatting) : 
+
 NOTE: ONLY CONTAINS PORTIONS FROM APPENDIX B TO H (A to G in this document) from full developer guide
 
 [appendix]

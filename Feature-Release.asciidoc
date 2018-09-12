@@ -1,14 +1,36 @@
 == Feature Release
+// Authors : Adrian <https://github.com/QzSG>; Lu Han <https://github.com/luhan02>
 
-Horizontal and vertial headings
-[cols="h,25%,25%,25%,25%",options="header",width="50%"]
+[cols="<25%,25%,25%,25%,25%",options="header",width="50%"]
 |==================================
-|Name \ Milestone      |v1.1|v1.2|v1.3| v1.4
-||||
-||||||||
-|Q2    |322  |276     |383  | 981
-|Q3    |298  |252     |274  | 824
-|Q4    |344  |247     |402  | 993
+|Name \ Milestone      |v1.1|v1.2|v1.3| v1.4 | v2.0
+
+|Adrian Tan
+
+link:https://github.com/QzSG[@QzSG]
+| | | | |
+
+|Chen Song Jian
+
+link:https://github.com/ChenSongJian[@ChenSongJian]
+| | | | |
+
+|Ian Tjahjono
+
+link:https://github.com/orgs/CS2113-AY1819S1-T13-1/people/ian-tjahjono[@ian-tjahjono]
+| | | | |
+
+|Lu Han
+
+link:https://github.com/luhan02[@luhan02]
+| | | | |
+
+|Mario
+
+link:https://github.com/orgs/CS2113-AY1819S1-T13-1/people/T0roloco[@T0roloco]
+| | | | |
+
+
 |==================================
 
 _{More to be added}_

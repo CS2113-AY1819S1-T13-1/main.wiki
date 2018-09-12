@@ -1,5 +1,21 @@
-== Feature Release
-// Authors : Adrian <https://github.com/QzSG>; Lu Han <https://github.com/luhan02>; Ian <https://github.com/ian-tjahjono>;
+= Feature Release
+Adrian <https://github.com/QzSG>; Lu Han <https://github.com/luhan02>; Ian <https://github.com/ian-tjahjono>;
+:site-section: DraftDeveloperGuide
+:toc:
+:toc-title:
+:toc-placement: preamble
+:sectnums:
+:imagesDir: images
+:stylesDir: stylesheets
+:xrefstyle: full
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:warning-caption: :warning:
+endif::[]
+:repoURL: https://github.com/CS2113-AY1819S1-T13-1/main/tree/master
+
+
 
 [cols="<15%,17%,17%,17%,17%,17%",options="header",width="50%"]
 |==================================

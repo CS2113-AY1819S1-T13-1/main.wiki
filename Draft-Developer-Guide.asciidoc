@@ -22,7 +22,7 @@ NOTE: ONLY CONTAINS PORTIONS FROM APPENDIX B TO H (A to G in this document) from
 [appendix]
 == Product Scope
 
-*Target user profile*:
+*Target user profile*: Busy final year SoC/Business Double Major student.
 
 * has a need to manage a significant number of tasks
 * prefer desktop apps over other types

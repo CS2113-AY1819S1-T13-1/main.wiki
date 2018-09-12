@@ -1,5 +1,5 @@
 == Feature Release
-// Authors : Adrian <https://github.com/QzSG>; Lu Han <https://github.com/luhan02>
+// Authors : Adrian <https://github.com/QzSG>; Lu Han <https://github.com/luhan02>; Ian <https://github.com/ian-tjahjono>;
 
 [cols="<15%,17%,17%,17%,17%,17%",options="header",width="50%"]
 |==================================
@@ -17,7 +17,7 @@ link:https://github.com/ChenSongJian[@ChenSongJian]
 
 |Ian Tjahjono
 
-link:https://github.com/orgs/CS2113-AY1819S1-T13-1/people/ian-tjahjono[@ian-tjahjono]
+link:https://github.com/ian-tjahjono[@ian-tjahjono]
 |Welcome Page |Delete |Undo | |
 
 |Lu Han
@@ -27,7 +27,7 @@ link:https://github.com/luhan02[@luhan02]
 
 |Mario
 
-link:https://github.com/orgs/CS2113-AY1819S1-T13-1/people/T0roloco[@T0roloco]
+link:https://github.com/T0roloco[@T0roloco]
 |Sort |Find | Attachments | |
 
 
